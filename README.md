@@ -159,6 +159,20 @@
 <div align="center">
   <img src="https://ghchart.rshah.org/4ADE80/reetikeshari274-dotcom" alt="Reeti's Emerald Contribution Graph" width="90%" />
 </div>
+
+<!-- 6. 3D ISOMETRIC CONTRIBUTION BLOCKS -->
+<h2 align="center">
+  <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="35">
+  `░▒▓█` Reeti's 3D Block Telemetry `█▓▒░`
+</h2>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=reetikeshari274-dotcom&theme=tokyonight" width="90%" alt="Reeti's 3D Contribution Telemetry" />
+</div>
+
+
 <!-- SHATTERED PIXEL DIVIDER -->
 <div align="center">
   <code>▀▄▀▄▀▄█▓▒░ QUEST_LOG_UNLOCKED ░▒▓█▄▀▄▀▄▀</code>
