@@ -172,6 +172,20 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=reetikeshari274-dotcom&theme=tokyonight" width="90%" alt="Reeti's 3D Contribution Telemetry" />
 </div>
 
+<!-- 6. RPG ACHIEVEMENT TROPHIES & TELEMETRY -->
+<h2 align="center">
+  <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="35">
+  `░▒▓█` Unlocked Server Achievements `█▓▒░`
+</h2>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=reetikeshari274-dotcom&theme=matrix&no-frame=true&no-bg=true&margin-w=12&row=1&column=6" alt="Reeti's Achievements" width="92%" />
+  <br/><br/>
+  <img src="https://ghchart.rshah.org/4ADE80/reetikeshari274-dotcom" alt="Emerald Contribution Blocks" width="88%" />
+</div>
+
 
 <!-- SHATTERED PIXEL DIVIDER -->
 <div align="center">
