@@ -1,0 +1,13 @@
+name: Tic Tac Toe
+on:
+  issues:
+    types: [opened]
+
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: doublegremlin/github-readme-tictactoe@main
+        with:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
