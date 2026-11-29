@@ -1,0 +1,34 @@
+name: Graph
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Ashutosh00710/github-readme-activity-graph@main
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: reetikeshari274-dotcom
+          BG_COLOR: "05080F"
+          COLOR: "4ADE80"
+          LINE: "4ADE80"
+          POINT: "FFFFFF"
+          AREA: true
+          HIDE_BORDER: true
+          CUSTOM_TITLE: "Reeti Emerald Contribution Graph"
+          OUTPUT_FILE: "graph.svg"
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add graph.svg
+          git commit -m "update graph" || exit 0
+          git push
