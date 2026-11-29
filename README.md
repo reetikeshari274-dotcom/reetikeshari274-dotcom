@@ -186,6 +186,21 @@
   <img src="https://ghchart.rshah.org/4ADE80/reetikeshari274-dotcom" alt="Emerald Contribution Blocks" width="88%" />
 </div>
 
+<!-- 6. INTERACTIVE MULTIPLAYER MINI-GAME -->
+<h2 align="center">
+  <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="35">
+  `░▒▓█` Multiplayer Arena — Click a Tile to Play! `█▓▒░`
+</h2>
+
+<div align="center">
+
+<!-- TICTACTOE:START -->
+<!-- TICTACTOE:END -->
+
+<code>🎮 [PVP_MODE: ACTIVE] • CLICK ANY CELL TO CHALLENGE REETI ░▒▓█</code>
+</div>
+
+
 
 <!-- SHATTERED PIXEL DIVIDER -->
 <div align="center">
