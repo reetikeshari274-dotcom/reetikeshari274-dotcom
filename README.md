@@ -142,7 +142,7 @@
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
 </div>
 
-<!-- 6. CONTRIBUTION GRAPH (EMERALD GREEN ONLY — 1 TIME) -->
+<!-- 6. CONTRIBUTION GRAPH & TELEMETRY -->
 <h2 align="center">
   <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="35">
   `░▒▓█` Reeti's Contribution Graph `█▓▒░`
@@ -152,80 +152,11 @@
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=reetikeshari274-dotcom&theme=chartreuse-dark&hide_border=true&area=true&bg_color=05080F&color=4ADE80&line=4ADE80&point=FFFFFF&custom_title=Reeti's%20Emerald%20Contribution%20Graph" alt="Emerald Contribution Graph" />
-</div>
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=reetikeshari274-dotcom&bg_color=05080F&color=4ADE80&line=4ADE80&point=FFFFFF&area=true&hide_border=true&custom_title=Reeti%20Emerald%20Contribution%20Graph" alt="Emerald Contribution Graph" />
-</div>
-<div align="center">
-  <img src="https://ghchart.rshah.org/4ADE80/reetikeshari274-dotcom" alt="Reeti's Emerald Contribution Graph" width="90%" />
-</div>
-
-<!-- 6. 3D ISOMETRIC CONTRIBUTION BLOCKS -->
-<h2 align="center">
-  <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="35">
-  `░▒▓█` Reeti's 3D Block Telemetry `█▓▒░`
-</h2>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=reetikeshari274-dotcom&theme=tokyonight" width="90%" alt="Reeti's 3D Contribution Telemetry" />
-</div>
-
-<!-- 6. RPG ACHIEVEMENT TROPHIES & TELEMETRY -->
-<h2 align="center">
-  <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="35">
-  `░▒▓█` Unlocked Server Achievements `█▓▒░`
-</h2>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=reetikeshari274-dotcom&theme=matrix&no-frame=true&no-bg=true&margin-w=12&row=1&column=6" alt="Reeti's Achievements" width="92%" />
   <br/><br/>
-  <img src="https://ghchart.rshah.org/4ADE80/reetikeshari274-dotcom" alt="Emerald Contribution Blocks" width="88%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=reetikeshari274-dotcom&theme=tokyonight" width="90%" alt="Reeti's Profile Summary Graph" />
+  <br/><br/>
+  <img src="https://ghchart.rshah.org/4ADE80/reetikeshari274-dotcom" alt="Reeti's Contribution Grid" width="90%" />
 </div>
-
-<!-- 6. INTERACTIVE MULTIPLAYER MINI-GAME -->
-<h2 align="center">
-  <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="35">
-  `░▒▓█` Multiplayer Arena — Click a Tile to Play! `█▓▒░`
-</h2>
-
-<div align="center">
-
-<!-- TICTACTOE:START -->
-<!-- TICTACTOE:END -->
-
-<code>🎮 [PVP_MODE: ACTIVE] • CLICK ANY CELL TO CHALLENGE REETI ░▒▓█</code>
-</div>
-
-<!-- 6. CONTRIBUTION GRAPH (EMERALD GREEN ONLY — 1 TIME) -->
-<h2 align="center">
-  <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="35">
-  `░▒▓█` Reeti's Contribution Graph `█▓▒░`
-</h2>
-
-<br/>
-
-<div align="center">
-  <img src="./graph.svg" alt="Emerald Contribution Graph" />
-</div>
-
-<!-- 6. CONTRIBUTION GRAPH (EMERALD GREEN ONLY — 1 TIME) -->
-<h2 align="center">
-  <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="35">
-  `░▒▓█` Reeti's Contribution Graph `█▓▒░`
-</h2>
-
-<br/>
-
-<div align="center">
-  <img src="./graph.svg" alt="Emerald Contribution Graph" />
-</div>
-
-
-
 
 <!-- SHATTERED PIXEL DIVIDER -->
 <div align="center">
