@@ -153,7 +153,9 @@
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=reetikeshari274-dotcom&theme=chartreuse-dark&hide_border=true&area=true&bg_color=05080F&color=4ADE80&line=4ADE80&point=FFFFFF&custom_title=Reeti's%20Emerald%20Contribution%20Graph" alt="Emerald Contribution Graph" />
 </div>
-
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=reetikeshari274-dotcom&bg_color=05080F&color=4ADE80&line=4ADE80&point=FFFFFF&area=true&hide_border=true&custom_title=Reeti%20Emerald%20Contribution%20Graph" alt="Emerald Contribution Graph" />
+</div>
 <!-- SHATTERED PIXEL DIVIDER -->
 <div align="center">
   <code>▀▄▀▄▀▄█▓▒░ QUEST_LOG_UNLOCKED ░▒▓█▄▀▄▀▄▀</code>
