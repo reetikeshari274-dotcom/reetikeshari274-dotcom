@@ -128,7 +128,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=reetikeshari274-dotcom&theme=tokyonight&hide_border=true&background=05080F&ring=4ADE80&fire=FF007F&currStreakLabel=4ADE80" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=reetikeshari274-dotcom&theme=tokyonight&hide_border=true&hide_current_streak=true&background=05080F&ring=4ADE80&fire=FF007F&currStreakLabel=4ADE80" alt="GitHub Streak" />
 </p>
 
 <p align="center">
@@ -199,6 +199,31 @@
 
 <code>🎮 [PVP_MODE: ACTIVE] • CLICK ANY CELL TO CHALLENGE REETI ░▒▓█</code>
 </div>
+
+<!-- 6. CONTRIBUTION GRAPH (EMERALD GREEN ONLY — 1 TIME) -->
+<h2 align="center">
+  <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="35">
+  `░▒▓█` Reeti's Contribution Graph `█▓▒░`
+</h2>
+
+<br/>
+
+<div align="center">
+  <img src="./graph.svg" alt="Emerald Contribution Graph" />
+</div>
+
+<!-- 6. CONTRIBUTION GRAPH (EMERALD GREEN ONLY — 1 TIME) -->
+<h2 align="center">
+  <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="35">
+  `░▒▓█` Reeti's Contribution Graph `█▓▒░`
+</h2>
+
+<br/>
+
+<div align="center">
+  <img src="./graph.svg" alt="Emerald Contribution Graph" />
+</div>
+
 
 
 
