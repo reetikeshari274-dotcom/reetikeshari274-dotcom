@@ -1,7 +1,13 @@
 name: Tic Tac Toe
+
 on:
+  workflow_dispatch:
   issues:
     types: [opened]
+
+permissions:
+  contents: write
+  issues: write
 
 jobs:
   play:
